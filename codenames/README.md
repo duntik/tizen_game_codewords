@@ -49,6 +49,10 @@ must be on the same Wi-Fi as the TV. The `.tpk` has its own small game server in
 directly: no internet, no account, no other computer. The TV never shows the colour of a word before it is opened.
 Late joiners go into the smaller team; if a captain leaves, the next player of the team takes over the key.
 
+**The TV's buttons on the phones:** «Next round» / «New match» on the result. «Teams» stays on the remote. A majority of the players (half, rounded up) decides, the TV shows how many have pressed, and the remote works as before.
+
+**The TV stays awake while you play (`.tpk`):** each answer or button press on a phone, a new player joining or a key on the remote keeps the TV's screensaver away for the next 10 minutes, and a tap on a phone also closes a screensaver that is already on. When nobody has done anything for 10 minutes, the TV's own screensaver comes as usual about 2 minutes later, so an OLED screen is protected when everyone has left. Just having the game open or phones connected does not keep the TV on.
+
 ## Languages
 
 English and Russian, each with its own word lists (chosen for that language, many with several meanings: bank, bat,
@@ -80,6 +84,10 @@ GitHub Actions runs the same steps on every push and attaches both files to a re
 ## License
 
 Code: MIT — see LICENSE. Content and third-party parts keep their own licences, listed above.
+
+Tested on a Samsung QE65S99HATXXU (Tizen 10). Needs Tizen 7.0 or newer.
+
+Found a problem? [Open an issue](https://github.com/duntik/tizen_game_codewords/issues/new/choose) — please include your TV model and app version.
 
 ---
 
@@ -126,6 +134,10 @@ IP-адрес компьютера; перезагрузить телевизо�
 слова, пока его не открыли. Опоздавшие попадают в меньшую команду; если капитан ушёл, ключ получает следующий игрок
 его команды.
 
+**Кнопки телевизора на телефонах:** «Следующий раунд» или новый матч на итогах. Смена команд — по-прежнему пультом. Решает большинство игроков (половина, с округлением вверх), телевизор показывает, сколько уже нажали, а пульт работает как раньше.
+
+**Телевизор не засыпает, пока вы играете (`.tpk`):** каждый ответ или нажатие кнопки на телефоне, новый игрок или кнопка пульта не дают включиться заставке телевизора следующие 10 минут, а нажатие на телефоне убирает заставку, если она уже появилась. Если 10 минут никто ничего не делает, заставка телевизора включается как обычно, примерно через 2 минуты, — так OLED-экран защищён, когда все разошлись. Просто открытая игра или подключённые телефоны телевизор не держат.
+
 ### Языки
 
 Английский и русский, у каждого свои списки слов (подобраны под язык, многие с несколькими значениями: ключ, коса,
@@ -157,3 +169,7 @@ GitHub Actions делает то же самое при каждом push и п�
 ### Лицензия
 
 Код — MIT, см. LICENSE. У содержимого и сторонних частей свои лицензии, они перечислены выше.
+
+Проверено на Samsung QE65S99HATXXU (Tizen 10). Нужен Tizen 7.0 или новее.
+
+Нашли проблему? [Откройте issue](https://github.com/duntik/tizen_game_codewords/issues/new/choose) — укажите, пожалуйста, модель телевизора и версию приложения.
